@@ -133,3 +133,17 @@ Feature requests, bug reports, permission for changes or white-label use:
 <sub>Keywords: free javascript widgets, blogger table of contents script, wordpress copy code button, cookie consent banner javascript, google consent mode v2, offline notification script, dark mode toggle javascript, qr code generator javascript, whatsapp click to chat link generator, animated svg icons, json-ld schema generator, adblock detector, jsdelivr cdn, no-dependency ui components.</sub>
 
 <div align="center"><sub>© 2026 Vijaya Kumar L (RisewithVJ)</sub></div>
+
+## Site assets
+
+Brand files used by RisewithVJ sites, served as-is through jsDelivr:
+
+| Site | Path |
+|---|---|
+| aiprompts (aiprompts.trendit.in) | `sites/aiprompts/assets/` (logo, icons, social images, fonts with their licences, colour tokens) |
+
+```text
+https://cdn.jsdelivr.net/gh/risewithvj/vjkit@main/sites/aiprompts/assets/logo/aiprompts-mark.svg
+```
+
+These files are the property of their site owner and are published for that site's use.
