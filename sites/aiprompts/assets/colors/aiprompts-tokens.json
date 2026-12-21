@@ -1,0 +1,122 @@
+{
+  "_meta": {
+    "name": "aiprompts brand tokens",
+    "version": "1.0",
+    "author": "Vijaya Kumar L (risewithvj)",
+    "url": "https://github.com/risewithvj"
+  },
+  "color": {
+    "light": {
+      "canvas": "#f6f5f2",
+      "surface": "#ffffff",
+      "panel": "#efede8",
+      "ink": "#16151a",
+      "muted": "#5b5862",
+      "accent": "#3048f0",
+      "accent-2": "#2236c8",
+      "hairline": "#e4e1da",
+      "control": "#8a8780",
+      "field": "#d9d5cc",
+      "success": "#15803d",
+      "danger": "#c2261d",
+      "warning": "#a15c07",
+      "on-accent": "#ffffff"
+    },
+    "dark": {
+      "canvas": "#121116",
+      "surface": "#1b1a21",
+      "panel": "#24232b",
+      "ink": "#f3f2f7",
+      "muted": "#a9a6b3",
+      "accent": "#8ea2ff",
+      "accent-2": "#b4c1ff",
+      "hairline": "#2c2a34",
+      "control": "#6e6b78",
+      "field": "#3a3843",
+      "success": "#4ade80",
+      "danger": "#f87171",
+      "warning": "#fbbf24",
+      "on-accent": "#0b0b12"
+    },
+    "tints": {
+      "light": [
+        {
+          "fill": "#ffe1d1",
+          "text": "#9a3412"
+        },
+        {
+          "fill": "#dbe5ff",
+          "text": "#1e3a8a"
+        },
+        {
+          "fill": "#dcf3e3",
+          "text": "#14532d"
+        },
+        {
+          "fill": "#f0deff",
+          "text": "#6b21a8"
+        },
+        {
+          "fill": "#fff1bd",
+          "text": "#713f12"
+        },
+        {
+          "fill": "#d8f1f3",
+          "text": "#155e75"
+        }
+      ],
+      "dark": [
+        {
+          "fill": "#3a2418",
+          "text": "#ffb592"
+        },
+        {
+          "fill": "#1a2547",
+          "text": "#a9bbff"
+        },
+        {
+          "fill": "#16301f",
+          "text": "#86efac"
+        },
+        {
+          "fill": "#2e1c3d",
+          "text": "#d8b4fe"
+        },
+        {
+          "fill": "#332b12",
+          "text": "#fde68a"
+        },
+        {
+          "fill": "#123034",
+          "text": "#67e8f9"
+        }
+      ]
+    },
+    "logo": {
+      "1": "#3048f0",
+      "2": "#ff7a45",
+      "3": "#22c55e",
+      "4": "#a855f7",
+      "spark": "#ffffff"
+    }
+  },
+  "radius": {
+    "xs": "8px",
+    "sm": "12px",
+    "md": "20px",
+    "lg": "28px",
+    "pill": "999px"
+  },
+  "font": {
+    "display": "Space Grotesk 700",
+    "body": "Inter 400-600",
+    "mono": "JetBrains Mono 500"
+  },
+  "motion": {
+    "easeStandard": "cubic-bezier(0.2, 0, 0, 1)",
+    "easeEntrance": "cubic-bezier(0, 0, 0, 1)",
+    "micro": "120-180ms",
+    "standard": "240ms",
+    "entrance": "560-700ms"
+  }
+}
